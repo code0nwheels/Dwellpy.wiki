@@ -13,7 +13,7 @@ This guide will help you install and run Dwellpy on Windows.
 Dwellpy requires Python 3.8 or newer. If you already have Python installed, you can skip to Step 2.
 
 ### Download Python
-1. Go to [[python.org/downloads](https://www.python.org/downloads/)](https://www.python.org/downloads/)
+1. Go to https://www.python.org/downloads/
 2. Click the yellow "Download Python" button (this gets the latest version)
 3. Run the downloaded installer
 
@@ -135,10 +135,10 @@ If you frequently encounter UAC prompts and need to click on them, you may want 
 
 If you're still having trouble:
 
-1. Check the [[Troubleshooting Guide](https://github.com/code0nwheels/dwellpy/wiki/Troubleshooting)](https://github.com/code0nwheels/dwellpy/wiki/Troubleshooting)
-2. Open an issue on [[GitHub](https://github.com/code0nwheels/dwellpy/issues)](https://github.com/code0nwheels/dwellpy/issues)
+1. Check the [Troubleshooting Guide](https://github.com/code0nwheels/dwellpy/wiki/Troubleshooting)
+2. Open an issue on [GitHub](https://github.com/code0nwheels/dwellpy/issues)
 3. Include your Windows version and any error messages you see
 
 ## Next Steps
 
-Once Dwellpy is running, check out the [[Configuration Guide](https://github.com/code0nwheels/dwellpy/wiki/Configuration)](https://github.com/code0nwheels/dwellpy/wiki/Configuration) to adjust the settings for your needs.
+Once Dwellpy is running, check out the [Configuration Guide](https://github.com/code0nwheels/dwellpy/wiki/Configuration) to adjust the settings for your needs.
